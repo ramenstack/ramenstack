@@ -11,14 +11,14 @@ I started out as a network engineer for a large enterprise and moved into securi
 - **Enterprise network engineering**: former Network Engineer for a large enterprise, which is the foundation for everything I do in security
 - **Segmentation & scoping**: using network segmentation to define and reduce PCI DSS scope, then validating that it holds
 - **Network security controls**: reviewing firewall and router rule sets against business justification (PCI DSS Requirement 1)
-- **Privileged access**: auditing the Active Directory groups that grant admin access to firewalls, routers and other infrastructure
-- **Service & port discovery**: PowerShell and Bash tooling that maps listening ports to the services that own them on Windows and Linux servers
 
 #### Security & compliance
 
 - **PCI DSS assessment**: scoping, control validation, evidence collection and assessment readiness
 - **Identity & access**: Active Directory and PingFederate authentication
 - **Automation**: scripting the repetitive parts of audits with PowerShell, Python and Google Sheets
+- **Privileged access**: auditing the Active Directory groups that grant admin access to firewalls, routers and other infrastructure
+- **Service & port discovery**: PowerShell and Bash tooling that maps listening ports to the services that own them on Windows and Linux servers
 
 #### Homelab & side projects
 
