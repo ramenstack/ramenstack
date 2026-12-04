@@ -4,7 +4,7 @@
 
 #### Networking background
 
-- **Enterprise network engineering**: former Network Engineer for a large enterprise, which is the foundation for everything I do in security
+- **Enterprise network engineering**: former Network Engineer for a large enterprise
 - **Segmentation & scoping**: using network segmentation to define and reduce PCI DSS scope, then validating that it holds
 - **Network security controls**: reviewing firewall and router rule sets against business justification (PCI DSS Requirement 1)
 
